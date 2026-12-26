@@ -5,8 +5,8 @@ Turn 50-page RFPs and grants into compliant, evidence-grounded winning proposals
 Built for Proposal Managers and Bid Directors at mid-sized NGOs, engineering/IT consultancies, and development contractors in Dhaka, Bangladesh bidding on World Bank, UNDP, ADB, FCDO, JICA, and Bangladesh e-GP tenders.
 
 ## Live Links
-- **Live Public URL:** `https://bidcraft-ai.vercel.app` (verified after deployment)
-- **GitHub Repository:** `https://github.com/mohammademon10/bidcraft-ai`
+- **Live Public URL:** https://bidcraft-ai-bay.vercel.app (verified HTTP 200 across all 12 routes + `/app/*` subroutes, zero login wall)
+- **GitHub Repository:** https://github.com/mohammademon10/bidcraft-ai
 
 ## Tech Stack
 - **Frontend:** React 18, TypeScript, Vite, Tailwind CSS, shadcn-style UI primitives, Recharts, Lucide Icons

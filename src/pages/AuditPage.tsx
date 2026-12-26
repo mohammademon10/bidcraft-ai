@@ -133,7 +133,7 @@ export function AuditPage() {
         <CardContent className="grid sm:grid-cols-3 gap-3 text-xs">
           <div className="p-3 rounded-md border bg-muted/20">
             <div className="text-muted-foreground">Production Alias</div>
-            <div className="font-mono font-medium mt-0.5 break-all">https://bidcraft-ai.vercel.app</div>
+            <div className="font-mono font-medium mt-0.5 break-all">https://bidcraft-ai-bay.vercel.app</div>
           </div>
           <div className="p-3 rounded-md border bg-muted/20">
             <div className="text-muted-foreground">Public Routes Check</div>
